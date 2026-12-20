@@ -1,0 +1,6 @@
+{
+    "browser": "Chrome",
+    "environment": "QA",
+    "timeout": 10,
+    "headless": false
+}

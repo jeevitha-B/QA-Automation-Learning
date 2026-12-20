@@ -1,0 +1,6 @@
+TC01 - Pass
+TC02 - Fail
+TC03 - Pass
+TC04 - Skipped
+TC05 - Pass
+TC06 - Fail

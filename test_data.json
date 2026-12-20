@@ -1,0 +1,22 @@
+[
+    {
+        "test_id": "TC01",
+        "actual": 200,
+        "expected": 200
+    },
+    {
+        "test_id": "TC02",
+        "actual": 404,
+        "expected": 200
+    },
+    {
+        "test_id": "TC03",
+        "actual": 201,
+        "expected": 201
+    },
+    {
+        "test_id": "TC04",
+        "actual": 500,
+        "expected": 200
+    }
+]
