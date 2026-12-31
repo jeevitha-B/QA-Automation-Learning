@@ -1,13 +1,10 @@
-from selenium import webdriver
 from pages.login_page import LoginPage
 from pages.product_page import ProductPage
 from pages.cart_page import CartPage
 from pages.checkout_page import CheckoutPage
 
 
-def test_checkout():
-
-    driver = webdriver.Chrome()
+def test_checkout(driver, base_url):
 
     try:
         # Initialize page objects
@@ -22,7 +19,7 @@ def test_checkout():
         ]
 
         # Step 1: Login
-        login_page.open_url("https://www.saucedemo.com/")
+        login_page.open_url(base_url)
         login_page.login("standard_user", "secret_sauce")
 
         assert "inventory.html" in driver.current_url, "Login failed"
@@ -82,9 +79,5 @@ def test_checkout():
         driver.save_screenshot("checkout_failure.png")
         raise
 
-    finally:
-        driver.quit()
 
 
-if __name__ == "__main__":
-    test_checkout()
